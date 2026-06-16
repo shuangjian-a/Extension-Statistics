@@ -1,0 +1,64 @@
+<!-- dashboard.html — Full statistics dashboard overlay -->
+
+<div class="statistics-dashboard">
+    <div class="statistics-dashboard-header">
+        <h2 data-i18n="dashboard_title">Statistics Dashboard</h2>
+        <button class="statistics-close-btn" id="statistics_close_dashboard">&times;</button>
+    </div>
+
+    <!-- Tabs -->
+    <div class="statistics-tabs">
+        <div class="statistics-tab active" data-tab="overview" data-i18n="tab_overview">Overview</div>
+
+        <div class="statistics-tab" data-tab="reports" data-i18n="tab_reports">Reports</div>
+        <div class="statistics-tab" data-tab="trends" data-i18n="tab_trends">Trends</div>
+    </div>
+
+    <!-- Tab: Overview -->
+    <div class="statistics-tab-content active" id="statistics_tab_overview">
+        <div class="statistics-cards-grid" id="statistics_overview_cards">
+            <!-- Cards injected by JS -->
+        </div>
+
+        <div class="statistics-report-section">
+            <h3 data-i18n="most_active_characters">Most Active Characters</h3>
+            <div class="statistics-bar-chart" id="statistics_most_active_chart">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+
+        <div class="statistics-report-section">
+            <h3 data-i18n="chat_streaks">Chat Streaks</h3>
+            <div id="statistics_streaks_section">
+                <span class="statistics-spinner"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tab: Reports -->
+    <div class="statistics-tab-content" id="statistics_tab_reports">
+        <div style="margin-bottom:12px;">
+            <div class="statistics-btn-group">
+                <button class="statistics-btn" data-i18n="generate_monthly" id="statistics_dash_gen_monthly">Monthly</button>
+                <button class="statistics-btn" data-i18n="generate_quarterly" id="statistics_dash_gen_quarterly">Quarterly</button>
+                <button class="statistics-btn" data-i18n="generate_yearly" id="statistics_dash_gen_yearly">Yearly</button>
+                <button class="statistics-btn" data-i18n="generate_all" id="statistics_dash_gen_all">Generate All</button>
+            </div>
+        </div>
+        <div id="statistics_report_list" class="statistics-report-list">
+            <span data-i18n="no_reports_yet">No reports generated yet.</span>
+        </div>
+    </div>
+
+    <!-- Tab: Trends -->
+    <div class="statistics-tab-content" id="statistics_tab_trends">
+        <div style="margin-bottom:12px;display:flex;gap:4px;">
+            <button class="statistics-btn statistics-trend-tab active" data-trend="monthly" data-i18n="monthly_report">Monthly</button>
+            <button class="statistics-btn statistics-trend-tab" data-trend="quarterly" data-i18n="quarterly_report">Quarterly</button>
+            <button class="statistics-btn statistics-trend-tab" data-trend="yearly" data-i18n="yearly_report">Yearly</button>
+        </div>
+        <div id="statistics_trends_content">
+            <span class="statistics-spinner"></span>
+        </div>
+    </div>
+</div>

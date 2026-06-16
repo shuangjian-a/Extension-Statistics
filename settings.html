@@ -1,0 +1,106 @@
+<!-- settings.html — Inline drawer settings panel for Statistics Extension -->
+
+<div id="statistics_settings" class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+        <b data-i18n="extension_name">Statistics</b>
+        <small style="margin-left:8px;opacity:0.6;">v1.0.0</small>
+        <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content" style="padding-top:10px;">
+        <!-- General Configuration -->
+        <div class="statistics-config-row">
+            <label>
+                <input type="checkbox" id="statistics_auto_generate" checked>
+                <span data-i18n="auto_generate">Auto-generate reports</span>
+            </label>
+        </div>
+        <div class="statistics-config-row">
+            <label>
+                <input type="checkbox" id="statistics_show_notifications" checked>
+                <span data-i18n="show_notifications">Show notifications</span>
+            </label>
+        </div>
+        <div class="statistics-config-row">
+            <label for="statistics_dormant_days" data-i18n="dormant_days_threshold">Neglect threshold (days):</label>
+            <input type="number" id="statistics_dormant_days" value="30" min="7" max="365">
+        </div>
+        <div class="statistics-config-row">
+            <label for="statistics_language" data-i18n="language">Language:</label>
+            <select id="statistics_language">
+                <option value="zh" data-i18n="chinese">中文</option>
+                <option value="en" data-i18n="english">English</option>
+            </select>
+        </div>
+
+        <div class="statistics-config-row">
+            <label>
+                <input type="checkbox" id="statistics_count_hidden">
+                <span data-i18n="count_hidden">Count hidden messages</span>
+            </label>
+        </div>
+
+        <hr style="border-color:var(--SmartThemeBorderColor);margin:14px 0;">
+
+        <!-- Tag Filtering Configuration -->
+        <div style="font-weight:600;margin-bottom:8px;" data-i18n="tag_filter_title">Content Tag Filtering</div>
+        <div style="font-size:12px;color:var(--SmartThemeSubtleColor);margin-bottom:8px;" data-i18n="tag_filter_desc">
+            Select which tag blocks to count. Leave empty to count all text.
+        </div>
+
+        <div class="statistics-config-row">
+            <label>
+                <input type="checkbox" id="statistics_tag_enabled" checked>
+                <span data-i18n="tag_filter_title">Enable tag filtering</span>
+            </label>
+        </div>
+
+        <div class="statistics-config-row" style="flex-direction:column;align-items:flex-start;gap:4px;">
+            <div>
+                <label style="font-weight:400;">
+                    <input type="radio" name="statistics_tag_mode" value="include" checked>
+                    <span data-i18n="tag_include">Include tags</span>
+                </label>
+                <label style="font-weight:400;margin-left:12px;">
+                    <input type="radio" name="statistics_tag_mode" value="exclude">
+                    <span data-i18n="tag_exclude">Exclude tags</span>
+                </label>
+                <label style="font-weight:400;margin-left:12px;">
+                    <input type="radio" name="statistics_tag_mode" value="off">
+                    <span data-i18n="tag_no_filter">不筛选</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="statistics-config-row" style="flex-direction:column;align-items:stretch;gap:4px;">
+            <label for="statistics_tag_include" data-i18n="tag_include" style="font-weight:400;font-size:12px;">Include tags (comma-separated):</label>
+            <textarea id="statistics_tag_include" rows="2" style="width:100%;resize:vertical;font-family:monospace;" placeholder="例：content"></textarea>
+        </div>
+
+        <div class="statistics-config-row" style="flex-direction:column;align-items:stretch;gap:4px;">
+            <label for="statistics_tag_exclude" data-i18n="tag_exclude" style="font-weight:400;font-size:12px;">Exclude tags (comma-separated):</label>
+            <textarea id="statistics_tag_exclude" rows="2" style="width:100%;resize:vertical;font-family:monospace;" data-i18n-placeholder="tag_example" placeholder="e.g. thinking"></textarea>
+        </div>
+
+        <hr style="border-color:var(--SmartThemeBorderColor);margin:14px 0;">
+
+        <!-- Historical Data Import -->
+        <div style="font-weight:600;margin-bottom:8px;" data-i18n="import_history">Import Historical Chat Data</div>
+        <div style="font-size:12px;color:var(--SmartThemeSubtleColor);margin-bottom:8px;" data-i18n="import_history_desc">
+            Scan existing chat files to populate statistics from before the extension was installed.
+        </div>
+        <div class="statistics-btn-group">
+            <button class="statistics-btn" id="statistics_import_history"><span data-i18n="import_history">Import Historical Data</span></button>
+        </div>
+        <div id="statistics_import_status" style="font-size:12px;color:var(--SmartThemeSubtleColor);margin-top:4px;word-break:break-all;"></div>
+
+        <hr style="border-color:var(--SmartThemeBorderColor);margin:14px 0;">
+
+        <!-- Import / Export Data Files -->
+        <div class="statistics-io-buttons">
+            <button class="statistics-btn" id="statistics_export_data" data-i18n="export_data">Export Data</button>
+            <button class="statistics-btn" id="statistics_import_data" data-i18n="import_data">Import Data</button>
+        </div>
+        <input type="file" id="statistics_import_file" accept=".json" style="display:none;">
+
+    </div>
+</div>

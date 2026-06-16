@@ -1,0 +1,70 @@
+<!-- report-view.html — Single report detail overlay -->
+
+<div class="statistics-dashboard">
+    <div class="statistics-dashboard-header">
+        <h2 id="statistics_report_title" data-i18n="report_title">Report</h2>
+        <button class="statistics-close-btn" id="statistics_close_report">&times;</button>
+    </div>
+
+    <div id="statistics_report_meta" style="margin-bottom:12px;font-size:13px;color:var(--SmartThemeSubtleColor);">
+        <!-- Meta info injected by JS -->
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="statistics-cards-grid" id="statistics_report_cards">
+        <!-- Cards injected by JS -->
+    </div>
+
+    <!-- Per-Character Breakdown -->
+    <div class="statistics-report-section">
+        <h3 data-i18n="per_character_breakdown">Per-Character Breakdown</h3>
+        <div style="overflow-x:auto;">
+            <table class="statistics-table" id="statistics_report_table">
+                <thead>
+                    <tr>
+                        <th data-i18n="character_name">Character</th>
+                        <th data-i18n="user_messages">User Msgs</th>
+                        <th data-i18n="ai_messages">AI Msgs</th>
+                        <th data-i18n="user_words">User Words</th>
+                        <th data-i18n="ai_words">AI Words</th>
+                        <th data-i18n="chat_days">Days</th>
+                        <th data-i18n="trends">Trend</th>
+                    </tr>
+                </thead>
+                <tbody id="statistics_report_table_body">
+                    <!-- Injected by JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- New Characters -->
+    <div class="statistics-report-section" id="statistics_report_new_section">
+        <h3 data-i18n="new_characters">New Characters</h3>
+        <div id="statistics_report_new_content">
+            <!-- Injected by JS -->
+        </div>
+    </div>
+
+    <!-- Dormant Characters -->
+    <div class="statistics-report-section" id="statistics_report_dormant_section">
+        <h3 data-i18n="dormant_characters">Neglected Characters</h3>
+        <div id="statistics_report_dormant_content">
+            <!-- Injected by JS -->
+        </div>
+    </div>
+
+    <!-- Chat Streaks -->
+    <div class="statistics-report-section" id="statistics_report_streaks_section">
+        <h3 data-i18n="chat_streaks">Chat Streaks</h3>
+        <div id="statistics_report_streaks_content">
+            <!-- Injected by JS -->
+        </div>
+    </div>
+
+    <!-- Export Buttons -->
+    <div class="statistics-io-buttons" style="margin-top:16px;">
+        <button class="statistics-btn" id="statistics_report_export_html" data-i18n="export_html">Export HTML</button>
+        <button class="statistics-btn" id="statistics_report_export_json" data-i18n="export_json">Export JSON</button>
+    </div>
+</div>

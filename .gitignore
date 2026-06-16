@@ -1,0 +1,21 @@
+# Claude Code personal settings
+.claude/
+
+# macOS metadata
+.DS_Store
+
+# Logs
+*.log
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# Project internal docs (not for distribution)
+PRD.md
+
+# Node.js
+node_modules/
+
+# Temporary files
+*.tmp
