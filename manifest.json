@@ -3,8 +3,8 @@
     "loading_order": 30,
     "js": "index.js",
     "css": "style.css",
-    "author": "Community",
+    "author": "霜见",
     "version": "1.0.0",
-    "homePage": "https://github.com/",
-    "auto_update": false
+    "homePage": "https://github.com/shuangjian-a/Extension-Statistics",
+    "auto_update": true
 }
